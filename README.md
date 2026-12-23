@@ -1,6 +1,8 @@
 # Desert Airplane
 
-A Three.js flight simulation game where you control a war airplane flying over an infinite low-poly desert with WASD controls.
+A browser-based flight simulation prototype featuring dynamically loaded low-poly desert terrain, keyboard-controlled flight and 3D model loading.
+
+Built with Three.js, JavaScript and Vite. The codebase separates game entities, input systems, rendering, model loading and configuration.
 
 ## Tech Stack
 
